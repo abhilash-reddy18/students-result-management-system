@@ -19,4 +19,9 @@ A Python-based console application for managing student academic records. It sup
 2. Run the Python file in terminal or Jupyter Notebook
 3. Follow on-screen instructions
 
+## Files Included
+- Student_Result_Management_System.ipynb – Jupyter Notebook version for interactive execution
+- Student_Result_Management_System.py – Python script version for direct execution
+
+
 
