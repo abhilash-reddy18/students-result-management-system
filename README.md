@@ -1,2 +1,22 @@
-# students-result-management-system
-A Python-based console application for managing student academic records. It supports multiple student entries, validates input marks, calculates total and average scores, assigns grades, and determines pass/fail status. The project demonstrates core Python concepts such as loops, conditionals, lists, dictionaries, and user input handling.
+# Student Result Management System
+
+A Python-based console application for managing student academic records. It supports multiple student entries, input validation, total and average calculation, grade assignment, and pass/fail evaluation.
+
+## Features
+- Multiple student data entry
+- Input validation (marks range check)
+- Automatic grade calculation
+- Pass/Fail result generation
+- Structured report card output
+
+## Technologies Used
+- Python
+- Lists & Dictionaries
+- Loops and Conditional Statements
+
+## How to Run
+1. Clone the repository
+2. Run the Python file in terminal or Jupyter Notebook
+3. Follow on-screen instructions
+
+
